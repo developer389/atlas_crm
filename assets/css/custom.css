@@ -1,0 +1,5 @@
+/* Keep sidebar menu labels on a single line (no wrap). */
+#side-menu .menu-text,
+#side-menu .sub-menu-text {
+  white-space: nowrap;
+}
